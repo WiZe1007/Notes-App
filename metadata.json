@@ -1,0 +1,6 @@
+{
+  "name": "Notes Sync",
+  "description": "An elegant offline-first note-taking application with automatic cloud synchronization and smart AI features.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
